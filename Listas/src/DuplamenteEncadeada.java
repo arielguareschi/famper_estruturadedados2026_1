@@ -63,6 +63,7 @@ public class DuplamenteEncadeada {
             System.out.println("Lista vazia");
             return;
         }
+
         NoDuplo atual = inicio;
         System.out.println("Elementos da lista:");
         while (atual != null) {
