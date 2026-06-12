@@ -7,7 +7,7 @@ public class Principal {
 
         int opcao;
         do {
-            System.out.println("\nARVORE BINARIEs");
+            System.out.println("\nARVORE BINARIE");
             System.out.println("1 - Inserir");
             System.out.println("2 - Buscar");
             System.out.println("3 - Remover");
