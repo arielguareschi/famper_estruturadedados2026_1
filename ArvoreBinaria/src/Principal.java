@@ -32,7 +32,7 @@ public class Principal {
                     if (arvore.buscar(valorBusca)){
                         System.out.println("Valor encontrado!");
                     } else {
-                        System.out.println("Valor nao encontrado!");
+                        System.out.println("Valor nao encontrado!2");
                     }
                     break;
                 case 3:
